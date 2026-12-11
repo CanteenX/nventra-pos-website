@@ -161,7 +161,7 @@ export function FloorPlan({ compact = false }: { compact?: boolean }) {
                 {t.note}
               </span>
             ) : (
-              <span className="text-[0.78em] opacity-70">{TABLE_STATE_LABEL[t.state]}</span>
+              <span className="text-[0.78em]">{TABLE_STATE_LABEL[t.state]}</span>
             )}
           </div>
         ))}
