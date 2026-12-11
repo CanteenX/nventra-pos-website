@@ -63,32 +63,32 @@
   --ring: #b43b0a;
   --header-bg: rgb(251 248 243 / 0.8);
   /* table / ticket states in the UI illustrations (muted, not neon) */
-  --ok: #4d6b57;
-  --busy: #b43b0a;
-  --held: #a16207;
+  --ok: #405c49;
+  --busy: #9c3208;
+  --held: #835008;
 }
 
-/* Black / charcoal: the default theme and dark bands (.scheme-dark). */
+/* Orange on black: the default theme and dark bands (.scheme-dark). */
 :root[data-theme="dark"],
 .scheme-dark {
   color-scheme: dark;
-  --bg: #111113;
-  --bg-subtle: #161618;
-  --fg: #f5f0e8; /* 16.6:1 on bg */
-  --fg-muted: #aba399; /* 7.6:1 on bg, 6.9:1 on card */
-  --card: #1b1b1e;
-  --card-hover: #232327;
-  --line: #2b2b30;
-  --line-strong: #3d3d43;
-  --brand: #f97316; /* text on it is --brand-fg (6.7:1) */
+  --bg: #0a0a0a;
+  --bg-subtle: #101010;
+  --fg: #f5f0e8;
+  --fg-muted: #aba399;
+  --card: #141414;
+  --card-hover: #1d1d1d;
+  --line: #282828;
+  --line-strong: #3b3b3b;
+  --brand: #f97316;
   --brand-hover: #fb8a3c;
-  --brand-pressed: #ea580c; /* 5.3:1 with --brand-fg */
-  --brand-fg: #111113;
-  --brand-text: #fb923c; /* orange text: 8.3:1 on bg, 7.6:1 on card */
+  --brand-pressed: #ea580c;
+  --brand-fg: #0a0a0a;
+  --brand-text: #fb923c;
   --primary: #fb923c;
-  --primary-fg: #111113;
+  --primary-fg: #0a0a0a;
   --ring: #fb923c;
-  --header-bg: rgb(17 17 19 / 0.78);
+  --header-bg: rgb(10 10 10 / 0.78);
   --ok: #9cb8a3;
   --busy: #fb923c;
   --held: #e8b04b;
@@ -96,8 +96,8 @@
 
 /* Dark bands inside the dark page sit a step deeper so they still read as bands. */
 :root[data-theme="dark"] .scheme-dark {
-  --bg: #0b0b0c;
-  --bg-subtle: #121214;
+  --bg: #070707;
+  --bg-subtle: #0e0e0e;
 }
 
 .scheme-dark {

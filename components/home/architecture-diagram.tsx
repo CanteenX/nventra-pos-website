@@ -66,7 +66,7 @@ function Arrow({ x1, x2, y, label }: { x1: number; x2: number; y: number; label:
 export function ArchitectureDiagram() {
   return (
     <figure className="rounded-3xl border border-line bg-card p-4 sm:p-8">
-      <div className="overflow-x-auto">
+      <div role="region" aria-label="Architecture diagram" tabIndex={0} className="overflow-x-auto">
         <svg
           viewBox="0 0 960 300"
           role="img"

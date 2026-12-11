@@ -13,7 +13,7 @@ export function CodeBlock({ code, label = "Terminal" }: CodeBlockProps) {
         <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/65">{label}</span>
         <CopyButton value={code} className="border-white/20 bg-transparent text-white hover:bg-white/10" />
       </div>
-      <pre className="overflow-x-auto p-4 text-[13px] leading-relaxed">
+      <pre tabIndex={0} aria-label="Installation command" className="overflow-x-auto p-4 text-[13px] leading-relaxed">
         <code className="font-mono">{code}</code>
       </pre>
     </div>
