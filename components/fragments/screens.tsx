@@ -232,7 +232,7 @@ export function GuestQrScreen() {
   return (
     <div className="flex h-full flex-col bg-bg text-fg">
       <div className="bg-brand px-[1.1em] pb-[1em] pt-[1.6em] text-brand-fg">
-        <span className="block text-[0.8em] font-medium opacity-70">Table T7 · Ordering</span>
+        <span className="block text-[0.8em] font-medium">Table T7 · Ordering</span>
         <span className="block text-[1.35em] font-semibold tracking-tight">{RESTAURANT.name}</span>
       </div>
       <div className="flex gap-[0.4em] overflow-hidden px-[1em] py-[0.8em]">
