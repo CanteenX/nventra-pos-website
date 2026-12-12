@@ -70,7 +70,7 @@ export default function InstallPage() {
           title="Settings in .env"
           lead="The installer writes these for you. Edit .env and re-run the installer (or docker compose up -d) to change them. Never commit the real .env."
         />
-        <div className="relative overflow-x-auto rounded-2xl border border-line bg-card">
+        <div role="region" aria-label="Installation options" tabIndex={0} className="relative overflow-x-auto rounded-2xl border border-line bg-card">
           <table className="w-full min-w-[720px] border-collapse text-left text-sm">
             <caption className="sr-only">Environment variables</caption>
             <thead>

@@ -37,8 +37,8 @@ export function Logo({ className }: LogoProps) {
     <span className={cn("inline-flex items-center gap-2.5", className)}>
       <BrandMark />
       <span className="text-[15px] font-semibold tracking-tight">
-        {SITE.company}
-        <span className="ml-1 font-mono text-[11px] font-medium uppercase tracking-[0.2em] text-fg-muted">
+        {SITE.company}{" "}
+        <span className="font-mono text-[11px] font-medium uppercase tracking-[0.2em] text-fg-muted">
           POS
         </span>
       </span>

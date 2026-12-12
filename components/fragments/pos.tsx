@@ -151,17 +151,17 @@ export function FloorPlan({ compact = false }: { compact?: boolean }) {
             )}
           >
             <span className="text-[1.3em] font-semibold">{t.name}</span>
-            <span className="flex items-center gap-[0.25em] text-[0.82em] opacity-80">
+            <span className="flex items-center gap-[0.25em] text-[0.82em]">
               <Users className="size-[0.95em]" />
               {t.seats}
             </span>
             {t.note ? (
-              <span className="flex items-center gap-[0.25em] text-[0.78em] opacity-80">
+              <span className="flex items-center gap-[0.25em] text-[0.78em]">
                 {t.state === "occupied" ? <Clock className="size-[0.9em]" /> : null}
                 {t.note}
               </span>
             ) : (
-              <span className="text-[0.78em] opacity-70">{TABLE_STATE_LABEL[t.state]}</span>
+              <span className="text-[0.78em]">{TABLE_STATE_LABEL[t.state]}</span>
             )}
           </div>
         ))}

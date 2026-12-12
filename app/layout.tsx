@@ -29,7 +29,7 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   // Matches the default black theme (--bg in app/globals.css).
-  themeColor: "#111113",
+  themeColor: "#0a0a0a",
   viewportFit: "cover",
 };
 
